@@ -52,26 +52,6 @@ I am a **Multi-Domain Cloud & Systems Engineer** with hands-on experience design
 
 ---
 
-### :rocket: Latest Build: [`tvbox-router`](https://github.com/Aryan-136/tvbox-router)
-
-> Plug a cheap Android TV box into any office network, power it on, and reach **every NAS, FTP server, printer and camera on that LAN from anywhere**, with no port forwarding, even behind CGNAT.
-
-<p align="center">
-  <a href="https://github.com/Aryan-136/tvbox-router">
-    <img src="https://raw.githubusercontent.com/Aryan-136/tvbox-router/main/docs/images/demo.svg" alt="tvbox-router animated terminal demo" width="720" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Tailscale%20Subnet%20Router-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
-  <img src="https://img.shields.io/badge/Network%20Discovery-0288D1?style=flat-square&logo=wireshark&logoColor=white" alt="Discovery" />
-  <img src="https://img.shields.io/badge/Remote%20Wake--on--LAN-7B1FA2?style=flat-square&logo=powerapps&logoColor=white" alt="WoL" />
-  <img src="https://img.shields.io/badge/GitOps%20Deploys-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitOps" />
-  <img src="https://github.com/Aryan-136/tvbox-router/actions/workflows/ci.yml/badge.svg" alt="CI" />
-</p>
-
----
-
 ### :hammer_and_wrench: Comprehensive Technical Arsenal
 
 <div align="center">
