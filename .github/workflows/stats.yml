@@ -1,0 +1,42 @@
+name: Update Stats Cards
+
+# Self-hosted replacement for third-party stats services (which went offline).
+# Rebuilds stats.svg + langs.svg from the public GitHub API and publishes them
+# to the `metrics` branch, which the profile README links to.
+
+on:
+  schedule:
+    - cron: "30 2 * * *"   # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/stats.py", ".github/workflows/stats.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Render cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/stats.py "${{ github.repository_owner }}" out
+      - name: Publish to metrics branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: metrics
+          build_dir: out
+          commit_message: "chore: update stats cards"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

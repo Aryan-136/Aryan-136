@@ -52,6 +52,26 @@ I am a **Multi-Domain Cloud & Systems Engineer** with hands-on experience design
 
 ---
 
+### :rocket: Latest Build: [`tvbox-router`](https://github.com/Aryan-136/tvbox-router)
+
+> Plug a cheap Android TV box into any office network, power it on, and reach **every NAS, FTP server, printer and camera on that LAN from anywhere**, with no port forwarding, even behind CGNAT.
+
+<p align="center">
+  <a href="https://github.com/Aryan-136/tvbox-router">
+    <img src="https://raw.githubusercontent.com/Aryan-136/tvbox-router/main/docs/images/demo.svg" alt="tvbox-router animated terminal demo" width="720" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Tailscale%20Subnet%20Router-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
+  <img src="https://img.shields.io/badge/Network%20Discovery-0288D1?style=flat-square&logo=wireshark&logoColor=white" alt="Discovery" />
+  <img src="https://img.shields.io/badge/Remote%20Wake--on--LAN-7B1FA2?style=flat-square&logo=powerapps&logoColor=white" alt="WoL" />
+  <img src="https://img.shields.io/badge/GitOps%20Deploys-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitOps" />
+  <img src="https://github.com/Aryan-136/tvbox-router/actions/workflows/ci.yml/badge.svg" alt="CI" />
+</p>
+
+---
+
 ### :hammer_and_wrench: Comprehensive Technical Arsenal
 
 <div align="center">
@@ -101,6 +121,8 @@ I am a **Multi-Domain Cloud & Systems Engineer** with hands-on experience design
         <img src="https://img.shields.io/badge/VLAN%20Segregation-4CAF50?style=flat-square&logo=cisco&logoColor=white" alt="VLAN" />
         <img src="https://img.shields.io/badge/DHCP%20%2F%20DNS-3F51B5?style=flat-square&logo=serverfault&logoColor=white" alt="DNS" />
         <img src="https://img.shields.io/badge/ZFS%20Snapshots-000000?style=flat-square&logo=openzfs&logoColor=white" alt="ZFS" />
+        <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
+        <img src="https://img.shields.io/badge/Android%20%2F%20ADB-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android ADB" />
       </td>
     </tr>
     <tr>
@@ -140,6 +162,9 @@ I am a **Multi-Domain Cloud & Systems Engineer** with hands-on experience design
 
 | Repository | Specialization | Description |
 | :--- | :--- | :--- |
+| **[`tvbox-router`](https://github.com/Aryan-136/tvbox-router)** :new: | **Networking & Remote Access** | Turns a cheap Android TV box into a plug-and-play Tailscale subnet router: one-command network discovery, remote Wake-on-LAN, adb key-auth hardening, and GitOps deploys. 135 tests, CI on Linux & Windows. |
+| **[`CIS-Sentinel`](https://github.com/Aryan-136/CIS-Sentinel-Automated-Auditing-for-Windows-Linux-Systems)** :star: | **Compliance & Hardening** | Automated CIS-benchmark compliance auditing for Windows 11 Enterprise and Linux (RHEL / Ubuntu). |
+| **[`minvoice`](https://github.com/Aryan-136/minvoice)** | **Serverless / Edge** | Minimalist production invoicing framework on Cloudflare Workers & D1. |
 | **[`my-private-cloud`](https://github.com/Aryan-136/my-private-cloud)** | **Cloud Architecture** | Core AWS-inspired private cloud architecture, disaster recovery specifications, and unified container orchestration. |
 | **[`self-hosted-security-services`](https://github.com/Aryan-136/self-hosted-security-services)** | **Cloud Security** | Zero-Trust WireGuard VPN, Vaultwarden password management, CrowdSec behavioral IPS, and automated SSL/TLS rotation. |
 | **[`infrastructure-monitoring`](https://github.com/Aryan-136/infrastructure-monitoring)** | **Observability** | Prometheus time-series metrics collector, Grafana dashboard configurations, node-exporter, and Uptime Kuma SLA monitoring. |
@@ -163,8 +188,8 @@ I am a **Multi-Domain Cloud & Systems Engineer** with hands-on experience design
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Aryan-136&label=PROFILE%20VIEWS&color=00C853&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Aryan-136?label=FOLLOWERS&style=for-the-badge&logo=github&color=7B1FA2" alt="Followers" />
-  <img src="https://img.shields.io/badge/PUBLIC%20REPOSITORIES-31-0288D1?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-  <img src="https://img.shields.io/badge/CONTRIBUTIONS-120%2B%20COMMITS-F57C00?style=for-the-badge&logo=git&logoColor=white" alt="Contributions" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAryan-136&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=for-the-badge&logo=github&color=0288D1" alt="Public repositories (live)" />
+  <img src="https://img.shields.io/github/stars/Aryan-136?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&logo=github&color=F57C00" alt="Total stars (live)" />
 </p>
 
 <!-- Official Platane/snk Contribution Grid Animation -->
@@ -183,10 +208,10 @@ I am a **Multi-Domain Cloud & Systems Engineer** with hands-on experience design
 
 <br/>
 
-<!-- Responsive Dynamic Telemetry: GitHub Overview & Streak Tracker -->
+<!-- Self-hosted stats cards: rebuilt daily by .github/workflows/stats.yml (no third-party service) -->
 <div align="center">
-  <a href="https://github.com/Aryan-136">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Aryan-136&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="Aryan's GitHub Stats" height="195" />
+  <a href="https://github.com/Aryan-136?tab=repositories">
+    <img src="https://raw.githubusercontent.com/Aryan-136/Aryan-136/metrics/stats.svg" alt="Aryan's GitHub Stats" height="195" />
   </a>
   <a href="https://github.com/Aryan-136">
     <img src="https://streak-stats.demolab.com/?user=Aryan-136&theme=tokyonight&hide_border=true" alt="Aryan's Streak Stats" height="195" />
@@ -197,8 +222,8 @@ I am a **Multi-Domain Cloud & Systems Engineer** with hands-on experience design
 
 <!-- Responsive Languages & Repository Distribution -->
 <div align="center">
-  <a href="https://github.com/Aryan-136">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aryan-136&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="195" />
+  <a href="https://github.com/Aryan-136?tab=repositories">
+    <img src="https://raw.githubusercontent.com/Aryan-136/Aryan-136/metrics/langs.svg" alt="Top Languages" height="195" />
   </a>
   <a href="https://github.com/Aryan-136">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aryan-136&theme=tokyonight" height="195" alt="Repositories per Language" />
